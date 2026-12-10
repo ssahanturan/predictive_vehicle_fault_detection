@@ -1,0 +1,13 @@
+# Simulink önbellek ve sürüm yedek dosyaları
+slprj/
+*.slxc
+*.slx.r*
+*.mdl.r*
+
+# MATLAB otomatik yedek ve derleme dosyaları
+*.asv
+*.m~
+*.mex*
+
+# Büyük .mat veri dosyalarını da hariç tutmak isterseniz alttaki # işaretini kaldırın:
+# *.mat
